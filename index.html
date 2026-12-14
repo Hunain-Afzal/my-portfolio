@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hunain | Aspiring Frontend Developer and IT Support Enthusiast</title>
+  <meta name="description"
+    content="Portfolio of Hunain, a Frontend Developer in training and IT Support enthusiast from Karachi, Pakistan. Projects built with HTML, CSS, and JavaScript.">
+  <meta name="theme-color" content="#0d1526">
+
+  <!-- Fonts: if they fail to load, the fallback fonts in style.css are used -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Instrument+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!--
+    ==========================================================
+    EDIT ME: Replace every link marked data-placeholder
+    (GitHub, LinkedIn, project links, email) with your real ones.
+    Search this file for "data-placeholder" to find them all.
+    ==========================================================
+  -->
+
+  <!-- ===== Navigation ===== -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="#home" aria-label="Hunain, back to top">
+        <span class="logo-mark" aria-hidden="true">H</span>
+        <span class="logo-text">Hunain Afzal</span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a class="nav-link" href="#home">Home</a></li>
+        <li><a class="nav-link" href="#about">About</a></li>
+        <li><a class="nav-link" href="#skills">Skills</a></li>
+        <li><a class="nav-link" href="#projects">Projects</a></li>
+        <li><a class="nav-link" href="#education">Education</a></li>
+        <li><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ===== Hero ===== -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <!-- Replace "Hunain" with your full name if you like -->
+          <h1 id="hero-title">Hi, I'm Hunain</h1>
+          <p class="hero-role">Frontend Developer in Training | IT Support Enthusiast</p>
+          <p class="hero-intro">
+            I'm an aspiring Frontend Developer with a growing interest in IT Support and Networking.
+            I enjoy building websites, learning new technologies, and solving technical problems.
+            I'm continuously improving my skills through practical projects and professional training.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">View My Projects</a>
+            <a class="btn btn-secondary" href="#contact">Contact Me</a>
+          </div>
+
+          <ul class="social-list" aria-label="Social links">
+            <li>
+              <a class="social-link" href="https://github.com/Hunain-Afzal" data-placeholder="GitHub" target="_blank"
+                rel="noopener noreferrer" aria-label="GitHub profile">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a class="social-link" href="https://www.linkedin.com/in/hunain-afzal-057871413/" data-placeholder="LinkedIn" target="_blank" rel="noopener noreferrer"
+                aria-label="LinkedIn profile">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z" />
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Initials graphic instead of a profile photo -->
+        <aside class="hero-card" aria-label="What I'm working on">
+          <div class="monogram" aria-hidden="true">H</div>
+          <h2 class="hero-card-title">Right now</h2>
+          <ul class="status-list">
+            <li><span class="dot dot-done" aria-hidden="true"></span>Finished a Web Development course</li>
+            <li><span class="dot dot-active" aria-hidden="true"></span>Studying Frontend Development</li>
+            <li><span class="dot dot-active" aria-hidden="true"></span>Studying IT Support Engineering</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===== About ===== -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container narrow">
+        <h2 class="section-title" id="about-title">About me</h2>
+        <p>
+          I'm a student from Karachi, and I'm still completing my school education.
+          Alongside it, I finished a short Web Development course and I'm now learning Frontend Development.
+          I'm also studying IT Support Engineering, which has given me a good base in hardware, operating systems, and
+          networking.
+        </p>
+        <p>
+          I like learning by building. Each project I make teaches me something new,
+          whether it's how a page is structured, how to style it properly, or how to get data from an API.
+        </p>
+        <p>
+          I'm looking for entry-level roles and internships where I can learn from a team,
+          keep building real things, and grow my professional skills.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== Skills ===== -->
+    <section class="section section-alt" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <h2 class="section-title" id="skills-title">Skills</h2>
+        <p class="section-intro">What I use today, and what I'm still learning.</p>
+
+        <div class="skills-grid">
+          <article class="card">
+            <h3>Frontend Development</h3>
+            <ul class="chip-list">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+            </ul>
+          </article>
+
+          <article class="card card-learning">
+            <h3>Currently Learning</h3>
+            <ul class="chip-list">
+              <li>TypeScript</li>
+              <li>React.js</li>
+              <li>Next.js</li>
+            </ul>
+            <p class="card-note">Still in progress. I'm not claiming working experience with these yet.</p>
+          </article>
+
+          <article class="card">
+            <h3>Development Tools</h3>
+            <ul class="chip-list">
+              <li>Git</li>
+              <li>GitHub</li>
+              <li>Visual Studio Code</li>
+              <li>Claud</li>
+              <li>Gemini</li>
+              <li>Chatgpt</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>IT Support &amp; Fundamentals</h3>
+            <ul class="chip-list">
+              <li>Computer Hardware Basics</li>
+              <li>Operating Systems Basics</li>
+              <li>Networking Fundamentals</li>
+              <li>Technical Support Concepts</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Projects ===== -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <h2 class="section-title" id="projects-title">Projects</h2>
+        <p class="section-intro">Practice projects from my learning so far.</p>
+
+        <div class="projects-grid">
+
+          <!--
+            To add a new project: copy one whole <article class="card project-card"> block,
+            paste it below the last one, then change the text and links.
+          -->
+
+          <!-- Project 1 -->
+          <article class="card project-card">
+            <h3>WebWave: Blog Website</h3>
+            <p>
+              A blog website built using HTML, CSS, and JavaScript as a practical Web Development project.
+              The project helped me understand website structure, styling, and basic JavaScript functionality.
+            </p>
+            <ul class="chip-list" aria-label="Technologies used">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+            </ul>
+            <div class="project-actions">
+              <a class="btn btn-primary btn-small" href="https://hunain-afzal.github.io/Blog-Website/"
+                data-placeholder="WebWave live demo" target="_blank" rel="noopener noreferrer">Live Demo</a>
+              <a class="btn btn-secondary btn-small" href="https://github.com/Hunain-Afzal/Blog-Website.git"
+                data-placeholder="WebWave GitHub repository" target="_blank" rel="noopener noreferrer">Source Code</a>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="card project-card">
+            <h3>Weather Widget: Travel Agency</h3>
+            <p>
+              A weather widget project that uses a weather API to fetch and display real-time weather information for
+              different cities.
+              Built to practice JavaScript, API integration, Fetch API, and asynchronous programming.
+            </p>
+            <ul class="chip-list" aria-label="Technologies used">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>Weather API</li>
+            </ul>
+            <div class="project-actions">
+              <a class="btn btn-primary btn-small" href="https://hunain-afzal.github.io/Quick-Weather/"
+                data-placeholder="Weather Widget live demo" target="_blank" rel="noopener noreferrer">Live Demo</a>
+              <a class="btn btn-secondary btn-small" href="https://github.com/Hunain-Afzal/Quick-Weather"
+                data-placeholder="Weather Widget GitHub repository" target="_blank" rel="noopener noreferrer">Source
+                Code</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Education & Training ===== -->
+    <section class="section section-alt" id="education" aria-labelledby="education-title">
+      <div class="container narrow">
+        <h2 class="section-title" id="education-title">Education &amp; Training</h2>
+
+        <ol class="timeline">
+
+          <li class="timeline-item">
+            <article class="card">
+              <h3>Secondary School Certificate (SSC), Part I</h3>
+              <p class="meta">Board: Board of Secondary Eduction Karachi</p>
+              <p>Marks: 449/550 (81.64%)</p>
+              <p><span class="status status-active">In progress</span> Part II ongoing. Matric not yet completed.</p>
+            </article>
+          </li>
+
+          <li class="timeline-item">
+            <article class="card">
+              <h3>Web Development, Bano Qabil</h3>
+              <p class="meta">Duration: 2 months</p>
+              <p><span class="status status-done">Completed</span></p>
+              <p>Technologies: HTML, CSS, JavaScript, Bootstrap</p>
+            </article>
+          </li>
+
+          <li class="timeline-item">
+            <article class="card">
+              <h3>Frontend Development, Bano Qabil</h3>
+              <p class="meta">Duration: 6 months</p>
+              <p><span class="status status-active">In progress</span></p>
+              <p>Technologies: HTML, CSS, JavaScript, TypeScript, React.js, Next.js, Git, GitHub</p>
+            </article>
+          </li>
+
+          <li class="timeline-item">
+            <article class="card">
+              <h3>IT Support Engineering, Saylani Mass IT Training (SMIT)</h3>
+              <p><span class="status status-active">In progress</span></p>
+              <p>Focus: IT Support, Computer Hardware, Operating Systems, and Networking Fundamentals.</p>
+            </article>
+          </li>
+
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <h2 class="section-title" id="contact-title">Contact</h2>
+        <p class="section-intro">I'm open to entry-level roles and internships. Feel free to get in touch.</p>
+
+        <div class="contact-grid">
+
+          <ul class="contact-list">
+            <li>
+              <span class="contact-label">Email</span>
+              <a href="https://mail.google.com/mail/?view=cm&fs=1&to=hunainafzal499@gmail.com" target="_blank">
+                hunainafzal499@gmail.com
+              </a>
+            </li>
+            <li>
+              <span class="contact-label">GitHub</span>
+              <a href="https://github.com/Hunain-Afzal" data-placeholder="GitHub" target="_blank"
+                rel="noopener noreferrer">https://github.com/Hunain-Afzal</a>
+            </li>
+            <li>
+              <span class="contact-label">LinkedIn</span>
+              <a href="https://www.linkedin.com/in/hunain-afzal-057871413" data-placeholder="LinkedIn" target="_blank"
+                rel="noopener noreferrer">https://www.linkedin.com/in/hunain-afzal</a>
+            </li>
+            <li>
+              <span class="contact-label">Location</span>
+              <span>Karachi, Pakistan</span>
+            </li>
+          </ul>
+
+          <form class="contact-form card" id="contact-form" novalidate>
+            <p class="form-demo-note">
+              Click Send Message and Gmail will open with your message already written.
+              You only need to press Send there (you must be signed in to Gmail).
+            </p>
+
+            <div class="field">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" autocomplete="name" required aria-describedby="name-error">
+              <p class="field-error" id="name-error" role="alert"></p>
+            </div>
+
+            <div class="field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" autocomplete="email" required aria-describedby="email-error">
+              <p class="field-error" id="email-error" role="alert"></p>
+            </div>
+
+            <div class="field">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" required aria-describedby="subject-error">
+              <p class="field-error" id="subject-error" role="alert"></p>
+            </div>
+
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" required aria-describedby="message-error"></textarea>
+              <p class="field-error" id="message-error" role="alert"></p>
+            </div>
+
+            <button class="btn btn-primary" type="submit">Send Message</button>
+            <p class="form-status" id="form-status" role="status"></p>
+          </form>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-name">Hunain</p>
+        <p class="footer-tagline">Learning to build for the web, one project at a time.</p>
+      </div>
+      <ul class="social-list" aria-label="Social links">
+        <li>
+          <a class="social-link" href="https://github.com/Hunain-Afzal" data-placeholder="GitHub" target="_blank" rel="noopener noreferrer"
+            aria-label="GitHub profile">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a class="social-link" href="https://www.linkedin.com/in/hunain-afzal-057871413/" data-placeholder="LinkedIn" target="_blank" rel="noopener noreferrer"
+            aria-label="LinkedIn profile">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z" />
+            </svg>
+          </a>
+        </li>
+      </ul>
+    </div>
+    <p class="container copyright">&copy; <span id="year">2026</span> Hunain. All rights reserved.</p>
+  </footer>
+
+  <!-- Small message shown when a placeholder link is clicked -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
